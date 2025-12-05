@@ -86,9 +86,9 @@ I help businesses **scale, automate, and secure operations** by integrating:
 **AI Automation Central** — Hub for designing, deploying, and managing AI automation ecosystems
 
 ### 🌐 Web3 & Blockchain
-**The Staffing DAO** — Blockchain-powered workforce platform  
-**TokenWatch** — DeFi risk monitoring & multisig validation  
-**ChainAuditor** — Smart contract diff & exploit simulation
+**The Staffing DAO** — Blockchain-powered workforce platform 
+**Cybercyber Security** — Blockchain-powered workforce platform 
+**Cyber Security Challenge- 
 
 ### 📡 Infrastructure & Other
 **OffGrid Network Solutions** — Remote surveillance & off-grid communications  
